@@ -1,7 +1,6 @@
 const jwt = require("jsonwebtoken");
 
-let secret_key =
-  "26a8VsKC7m65GCT1GWPMQ8l5IBf0kMdQqMD2qMFfLX251wO96qjLfKAXvhDu7y8Q";
+const secret_key = "actual_secret_value";
 
 const authMiddleware = (req, res, next) => {
   const authHeader = req.headers["token"];
